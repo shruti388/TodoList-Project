@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* Ensure the wrapper can center vertically */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
